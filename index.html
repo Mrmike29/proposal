@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nuestra Historia</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Parisienne&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <div id="loader">
+    <h1 id="loaderTitle">
+      Searching...
+    </h1>
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+    <p id="loadingText">
+      Among billions of people...
+    </p>
+    <span id="percentage">0%</span>
+  </div>
+  <div id="transition"></div>
+
+  <main id="website">
+    <section id="cyberpunk" class="hero chapter">
+      <div class="overlay"></div>
+      <div class="hero-content">
+
+        <div id="introLog"></div>
+
+        <button id="continueStory" hidden>Continue</button>
+      </div>
+    </section>
+
+    <section id="rivals" class="chapter">
+
+      <video autoplay loop playsinline id="rivalsVideo">
+        <source src="video/rivals_intro.mp4" type="video/mp4">
+      </video>
+
+      <div id="rivalsModal">
+
+        <div class="rivals-panel">
+
+          <span class="rivals-tag">SYSTEM MESSAGE</span>
+
+          <h2>NUESTRO PROPIO UNIVERSO</h2>
+
+          <p id="rivalsMessage">
+            Entre tantos héroes y villanos,
+            entre portales que conectan universos,
+            tuve la suerte de encontrarte a ti,
+            en medio de un caos que terminó siendo nuestro.
+          </p>
+          <p id="rivalsMessage">
+
+            No necesito ser un héroe,
+            ni salvar el mundo,
+            si al terminar cada batalla
+            sigues siendo tú quien hace especial la partida.
+          </p>
+          <p id="rivalsMessage">
+            Podemos cambiar de héroe,
+            cambiar de mapa, cambiar de universo,
+            pero hay algo que nunca cambiaría:
+            y es encontrarte a mi lado en la base de nuestro equipo.
+          </p>
+
+          <button id="rivalsContinue">
+            CONTINUE
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section id="fortnite" class="chapter">
+      <div class="overlay-fortnite"></div>
+      <div class="fortnite-ui">
+
+        <img src="img/victory_royale.png" class="victory-banner">
+
+        <div class="stats-container">
+
+          <div class="stats">
+
+            <h2>No recuerdo cuántas partidas jugamos.</h2>
+            <h2>Pero sí recuerdo que nunca quería que fueran las últimas del día.</h2>
+
+            <div class="stats-grid">
+
+              <div class="stats-column">
+
+                <div class="stat">
+                  <span>Corazones Robados</span>
+                  <span>2</span>
+                </div>
+
+                <div class="stat">
+                  <span>Recuerdos Desbloqueados</span>
+                  <span>∞</span>
+                </div>
+
+                <div class="stat">
+                  <span>Mensajes Enviados</span>
+                  <span>+9999</span>
+                </div>
+
+                <div class="stat">
+                  <span>Llamadas hasta tarde</span>
+                  <span>Invaluables</span>
+                </div>
+
+                <div class="stat">
+                  <span>Persona Favorita</span>
+                  <span>TÚ</span>
+                </div>
+
+              </div>
+
+              <div class="stats-column">
+
+                <div class="stat">
+                  <span>Mejor Emparejamiento</span>
+                  <span>NOSOTROS</span>
+                </div>
+
+                <div class="stat">
+                  <span>Veces que Me Hiciste Sonreír</span>
+                  <span>∞</span>
+                </div>
+
+                <div class="stat">
+                  <span>Compatibilidad</span>
+                  <span>100%</span>
+                </div>
+
+                <div class="stat">
+                  <span>Estado de la Relación</span>
+                  <span>Cargando...</span>
+                </div>
+
+                <div class="stat">
+                  <span>Mejor logro</span>
+                  <span>Conocerte</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <button id="fortniteContinue">
+            CONTINUE
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="overwatch" class="chapter">
+      <video autoplay loop playsinline id="overwatchVideo">
+        <source src="video/overwatch_background.mp4" type="video/mp4">
+      </video>
+
+      <div id="overwatchModal">
+        <div class="overwatch-brand">
+
+          <img src="img/overwatch_logo.avif" alt="Overwatch" class="overwatch-logo">
+
+          <div class="overwatch-phrase">
+            <span class="overwatch-label">TÚ Y YO</span>
+            <p>UN FUTURO POR EL QUE VALE LA PENA LUCHAR</p>
+          </div>
+
+        </div>
+
+        <div class="achievement-container">
+
+          <div class="achievement">
+            <div class="achievement-icon">🏆</div>
+
+            <div class="achievement-info">
+              <span class="achievement-title">Achievement Unlocked</span>
+              <span class="achievement-text">Started Talking</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="teamChat">
+          <div id="messages"></div>
+          <div class="chat-input">
+            <span class="chat-prefix">[Party]:</span>
+            <input id="messageInput" placeholder="Type a message..." autocomplete="off">
+          </div>
+        </div>
+
+        <button id="overwatchContinue">
+          CONTINUE
+        </button>
+
+      </div>
+    </section>
+
+    <section id="anime" class="chapter">
+      <div class="anime-grid">
+        <div class="series-card">
+          <div class="card-inner">
+
+            <div class="card-front">
+              <img
+                src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExa29idm44aGh0N3B0ZnMzcHozbWE4cjRvd2QxeTl5Nzc2aWZ5M2p5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/kolCKSjB0dO3lE90FV/giphy.gif"
+                alt="Serie 1">
+              <div class="series-name">Digital Circus</div>
+            </div>
+
+            <div class="card-back">
+              <span class="card-label">MEMORIA DESBLOQUEADA</span>
+              <p>
+                No fue solo una serie que vimos.
+                Fue la primera experiencia
+                que nos hizo sentir más cerca.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="series-card">
+          <div class="card-inner">
+
+            <div class="card-front">
+              <img
+                src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWZkeGIzdmJueHZlNWFieXl1dXFmeGhjbXpxa3JrbnM4NzI0eWx0NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/opi5w0RNRsUfoBuiqk/giphy.gif"
+                alt="Serie 2">
+              <div class="series-name">Smoking Behind the Supermarket with You</div>
+            </div>
+
+            <div class="card-back">
+              <span class="card-label">MEMORIA DESBLOQUEADA</span>
+              <p>
+                Sin darnos cuenta,
+                otra historia terminó siendo
+                parte de la nuestra.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="series-card">
+          <div class="card-inner">
+
+            <div class="card-front">
+              <img
+                src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWlxajE4eHFqcjFrOTE4MmlkYnk1eTJ1M2Z4cTN5Z3BpZHEwcm1hNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fvi3LEWpn2Mmh1fnBK/giphy.gif"
+                alt="Serie 4">
+              <div class="series-name">The Apothecary Diaries</div>
+            </div>
+
+            <div class="card-back">
+              <span class="card-label">MEMORIA DESBLOQUEADA</span>
+              <p>
+                Quizá lo que más me gustaba
+                no era lo que estábamos viendo,
+                sino con quién lo estaba viendo.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="series-card">
+          <div class="card-inner">
+
+            <div class="card-front">
+              <img
+                src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExazlncno1MnRodjlveGpndXRhZGtxNDJrMjEyZmpidWZ5eXRsNGk0ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13Uqp5IGFpmDle/giphy.gif"
+                alt="Serie 3">
+              <div class="series-name">One Piece</div>
+            </div>
+
+            <div class="card-back">
+              <span class="card-label">MEMORIA DESBLOQUEADA</span>
+              <p>
+                Y entre capítulos, risas y conversaciones,
+                descubrí que compartir estas cosas contigo
+                siempre hacía que fueran mejores.
+              </p>
+              
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <button id="animeContinue">
+        CONTINUE
+      </button>
+    </section>
+
+    <section id="proposal" class="chapter">
+
+      <div class="proposal-overlay"></div>
+      <div class="hero-content">
+        <div class="proposal-terminal">
+
+          <div class="proposal-header">
+            <span>FINAL MISSION</span>
+            <span class="proposal-status">● ONLINE</span>
+          </div>
+
+          <div class="proposal-content">
+
+            <span class="proposal-label">
+              MISSION #007
+            </span>
+
+            <h1>
+              Esta misión solo la puedes completar tú
+            </h1>
+
+            <div class="proposal-divider"></div>
+
+            <div class="proposal-poem">
+
+              <p>
+                He jugado muchas partidas,
+                <br>
+                he recorrido muchos mundos,
+                <br>
+                y he vivido más historias de las que puedo recordar.
+              </p>
+
+              <p>
+                Pero entre todas ellas,
+                <br>
+                hubo una que nunca quise terminar.
+              </p>
+
+              <p>
+                Porque entre partidas, risas y madrugadas,
+                <br>
+                sin darme cuenta encontré algo más:
+                <br>
+                alguien con quien quiero seguir jugando
+                <br>
+                todos los capítulos que todavía nos quedan.
+              </p>
+
+              <p class="proposal-final-line">
+                Y sí, esta historia depende de una sola elección...
+              </p>
+
+            </div>
+
+            <label class="proposal-checkbox">
+
+              <input type="checkbox" id="girlfriendCheckbox">
+
+              <span class="custom-checkbox"></span>
+
+              <span>
+                ¿ACEPTAS SER MI NOVIA?
+              </span>
+
+            </label>
+
+            <button id="acceptMissionBtn" disabled>
+              ACCEPT MISSION
+            </button>
+
+          </div>
+
+          <div class="proposal-footer">
+
+            <span>QUEST STATUS: INCOMPLETE</span>
+
+            <span>REWARD: ❤️</span>
+
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <section id="month" class="chapter">
+      <div class="hero-content">
+        <div class="letter">
+
+          <div class="letter-content">
+
+            <p class="letter-date">
+              7 de agosto, 2026
+            </p>
+
+            <h1>
+              Para ti, mi amor
+            </h1>
+
+            <div class="letter-body">
+
+              <p>
+                Hace un mes comenzamos esta historia,
+                y aunque pueda parecer poco tiempo, contigo ha sido
+                suficiente para llenar estos días de recuerdos que
+                ya guardo con muchísimo cariño.
+              </p>
+
+              <p>
+                En este mes hemos compartido juegos, películas,
+                conversaciones, risas, momentos bonitos y también
+                esos pequeños instantes que probablemente para alguien
+                más no significarían demasiado.
+              </p>
+
+              <p>
+                Pero para mí sí.
+              </p>
+
+              <p>
+                Porque poco a poco te convertiste en esa persona con
+                la que quiero crear experiencias, jugar una
+                partida más aunque digamos que era la última, quedarme hablando
+                un rato más y desbloquear nuevos recuerdos juntos.
+              </p>
+
+              <p>
+                Y aunque Colombia y México estén separados por muchos
+                kilómetros, me encanta que de alguna manera hayamos
+                conseguido sentirnos tan cerca.
+              </p>
+
+              <p class="letter-highlight">
+                Este es apenas nuestro primer mes.
+                <br>
+                Y espero que sea solamente el primero de muchos.
+                <br>
+                Te amo.
+              </p>
+
+            </div>
+
+            <div class="letter-signature">
+
+              <span>Con todo mi cariño,</span>
+
+              <strong>
+                Mike ❤️
+              </strong>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <div id="chapterTransition">
+      <div class="transition-top"></div>
+      <div class="transition-bottom"></div>
+    </div>
+
+    <audio id="bgMusic" loop></audio>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
